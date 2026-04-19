@@ -1,0 +1,67 @@
+
+*,
+*::before,
+*::after{
+    padding: 0;
+    margin: 0;
+    box-sizing: inherit;
+}
+
+@font-face {
+    font-family: "Aquire";
+    src: url(../aquire-font/AquireBold-8Ma60.otf) format("opentype");
+    font-weight: bold;
+}
+
+html{
+    font-size: 62.5%;
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}   
+
+body{
+    box-sizing: border-box;
+    font-family: 'Source Sans Pro', sans-serif;
+    overflow-x: hidden;
+}
+
+.rtl{
+    direction: rtl;
+}
+.ltr{
+    direction: ltr;
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
+}
+
+button{
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+img{ display: block; }
+
+li{ list-style: none; }
+
+
+.header__container,
+.container,
+.footer__container{
+    margin-inline: 18%;
+}
+.container{
+    padding: 10rem 2rem;
+
+    &__text{
+        font-size: 1.8rem;
+        letter-spacing: 1px;
+    }
+}
+
+a:hover{
+    color: #C52358;
+}
