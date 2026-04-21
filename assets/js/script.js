@@ -1,4 +1,6 @@
-
+const yearElem = document.querySelector('#year');
+yearElem.textContent = new Date().getFullYear().toString();
+    
 const sendEmail = ()=>{
     Email.send({
         SecureToken : "bc5011b4-fc48-4cee-a1eb-7b55a2ec32fc",
